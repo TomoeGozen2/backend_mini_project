@@ -3,7 +3,7 @@ import 'dotenv/config';
 import express from 'express'
 import { MongoClient } from 'mongodb';
 import connectDB from './config/connection.js'
-import userRoutes from './routes/api/userRoutes.js'
+import userRoutes from './routes/userRoutes.js'
 import dns from 'node:dns';
 dns.setServers(['1.1.1.1', '8.8.8.8']);
 const app = express();
